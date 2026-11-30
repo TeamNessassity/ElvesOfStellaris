@@ -16,11 +16,10 @@ particle={
 			y=1
 			shader="ParticleAdditive"
 		}
-		# ORIGINAL: 100,150,255
 		color={
-			x=100.000
-			y=255.000
-			z=217.000
+			x=190.000
+			y=190.000
+			z=190.000
 			alpha=100.000,alpha_fade
 		}
 		position={
@@ -50,11 +49,10 @@ particle={
 			y=1
 			shader="ParticleAdditive"
 		}
-		# ORIGINAL: 100,150,255
 		color={
-			x=100.000
-			y=255.000
-			z=217.000
+			x=190.000
+			y=190.000
+			z=190.000
 			alpha=150.000,alpha_fade
 		}
 		position={
@@ -67,7 +65,6 @@ particle={
 		size={ 7.000,grow_fire 0.300 }
 		rotation={ 0.000 180.000 }
 	}
-	
 	subsystem={
 		name="halos"
 		max_amount=5
@@ -84,11 +81,10 @@ particle={
 			y=1
 			shader="ParticleAdditive"
 		}
-		# ORIGINAL: 150,180,255
 		color={
-			x=150.000
-			y=255.000
-			z=217.000
+			x=215.000
+			y=215.000
+			z=215.000
 			alpha=50.000,alpha_fade
 		}
 		position={

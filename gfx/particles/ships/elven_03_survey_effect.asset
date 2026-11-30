@@ -1,5 +1,5 @@
 particle={
-	name="ilythiiri_survey_effect"
+	name="elven_03_survey_effect"
 	subsystem={
 		name="light"
 		max_amount=10

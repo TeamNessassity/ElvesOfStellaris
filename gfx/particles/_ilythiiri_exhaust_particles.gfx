@@ -151,8 +151,8 @@ objectTypes = {
 	# For scans
 	
 	pdxparticle = {
-		name = "ilythiiri_survey_effect"
-		type = "ilythiiri_survey_effect"
+		name = "elven_03_survey_effect"
+		type = "elven_03_survey_effect"
 		
 		scale = 1.0
 	}

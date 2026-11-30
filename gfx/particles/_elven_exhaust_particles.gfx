@@ -210,7 +210,9 @@ objectTypes = {
 		scale = 1.0
 	}
 	
-	# For scans
+	##################
+	# ELVEN 01 SCANS #
+	##################
 	
 	pdxparticle = {
 		name = "elven_scan_trail_effect"
@@ -232,6 +234,15 @@ objectTypes = {
 		
 		scale = 1.0
 	}
+
+	##################
+	# ELVEN 02 SCANS #
+	##################
 	
-	
+	pdxparticle = {
+		name = "elven_02_survey_effect"
+		type = "elven_02_survey_effect"
+		
+		scale = 1.0
+	}
 }

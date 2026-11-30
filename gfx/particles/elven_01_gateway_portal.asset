@@ -1,6 +1,6 @@
-###########################
-## ELVEN GATEWAY EMITTER ##
-###########################
+#######################
+#### ELVEN GATEWAY ####
+#######################
 particle={
 	name="elven_01_gateway_portal_file"
 	subsystem={
@@ -23,10 +23,10 @@ particle={
 			y=1
 			shader="ParticleAdditive"
 		}
-		color={			#ELF HYPER RELAY	# ORIGINAL BLUE
-			x=144		# x=100				# x=100
-			y=100		# y=242				# y=150
-			z=255		# z=255				# z=255
+		color={			# LIFE RAINBOW (MULTI-COLOR RING)
+			x=200, life_rgb_r
+			y=200, life_rgb_g
+			z=200, life_rgb_b
 			alpha=255,alpha_fade
 		}
 		position={
@@ -50,7 +50,7 @@ particle={
 	}
 	subsystem={
 		name="glow"
-		max_amount=10
+		max_amount=16
 		slave_particles=0
 		sort="depth"
 		emitter_type="point"
@@ -63,13 +63,13 @@ particle={
 			file="gfx/particles/sun_flare.dds"
 			x=1
 			y=1
-			shader="ParticlePreAlphaBlend"
+			shader="ParticleAdditive"
 		}
-		color={					# ORIGINAL ELF		# ORIGINAL BLUE
-			x=98,alpha_fade		# x=50,alpha_fade	# x=50,alpha_fade
-			y=50,alpha_fade	# y=120,alpha_fade	# y=120,alpha_fade
-			z=219,alpha_fade	# z=220,alpha_fade	# z=220,alpha_fade
-			alpha=255,alpha_fade
+		color={					# MULTI-COLOR LIFETIME CYCLE
+			x=210,glow_life_r
+			y=210,glow_life_g
+			z=210,glow_life_b
+			alpha=130,alpha_fade
 		}
 		position={
 			x=0
@@ -83,11 +83,11 @@ particle={
 		velocity_pitch={ 0 5 }
 		velocity_yaw={ 0 5 }
 		velocity={ 0 0 }
-		life={ 2 0 }
-		emission=3
+		life={ 2.5 0 }
+		emission=5
 		size={ 150 0 }
-		rotation={ 0 90 }
-		rotation_speed={ -5 0 }	# -10 0
+		rotation={ 0 180 }
+		rotation_speed={ -8 16 }
 	}
 	subsystem={
 		name="blackness"
@@ -106,10 +106,10 @@ particle={
 			y=1
 			shader="ParticleAlphaBlend"
 		}
-		color={			# ORIGINAL ELF	# ORIGINAL BLUE
-			x=43		# x=0			# x=0
-			y=0			# y=150			# y=50
-			z=150		# z=145			# z=150
+		color={			# CONTRASTING TINT
+			x=150,shift_rgb_r
+			y=150,shift_rgb_g
+			z=150,shift_rgb_b
 			alpha=50,alpha_fade
 		}
 		position={
@@ -149,10 +149,10 @@ particle={
 			y=1
 			shader="ParticleAdditive"
 		}
-		color={					# ORIGINAL ELF			# ORIGINAL BLUE
-			x={ 78 15 }			# x={ 50 15 }			# x={ 50 15 }
-			y={ 50 15 }			# y={ 150 15 }			# y={ 80 15 }
-			z={ 150 15 }		# z={ 150 15 }			# z={ 150 15 }
+		color={					# LIFE RAINBOW (MULTI-COLOR SPIRALS)
+			x={ 170,life_rgb_r 15 }
+			y={ 170,life_rgb_g 15 }
+			z={ 170,life_rgb_b 15 }
 			alpha=220,spin_fade
 		}
 		position={
@@ -192,10 +192,10 @@ particle={
 			y=1
 			shader="ParticleAdditive"
 		}
-		color={			# ORIGINAL ELF			# ORIGINAL BLUE
-			x=144		# x=100					# x=100
-			y=99		# y=255					# y=160
-			z=255		# z=255					# z=255
+		color={			# LIFE RAINBOW
+			x=200,life_rgb_r
+			y=200,life_rgb_g
+			z=200,life_rgb_b
 			alpha=20,warp_tunnel
 		}
 		position={
@@ -233,10 +233,10 @@ particle={
 			y=1
 			shader="ParticleAlphaBlend"
 		}
-		color={				# ORIGINAL ELF				# ORIGINAL BLUE
-			x={ 78 5 }		# x={ 50 5 }				# x={ 50 5 }
-			y={ 50 5 }		# y={ 150 5 }				# y={ 80 5 }
-			z={ 150 5 }		# z={ 150 5 }				# z={ 150 5 }
+		color={				# LIFE RAINBOW
+			x={ 150,life_rgb_r 5 }
+			y={ 150,life_rgb_g 5 }
+			z={ 150,life_rgb_b 5 }
 			alpha=255,spin_fade
 		}
 		position={
@@ -279,10 +279,10 @@ particle={
 			y=1
 			shader="ParticlePreAlphaBlend"
 		}
-		color={					# ORIGINAL ELF					# ORIGINAL BLUE
-			x={ 215 30 }		# x={ 200 30 }					# x={ 200 30 }
-			y={ 199 255 }		# y={ 255 30 }					# y={ 200 30 }
-			z=255				# z=255							# z=255
+		color={					# LIFE RAINBOW (MULTI-COLOR SPARKS)
+			x={ 255,life_rgb_r 30 }
+			y={ 255,life_rgb_g 30 }
+			z={ 255,life_rgb_b 30 }
 			alpha=255
 		}
 		position={
@@ -322,10 +322,10 @@ particle={
 			y=1
 			shader="ParticleAdditive"
 		}
-		color={
-			x={ 255,R 25 }
-			y={ 255,G 25 }
-			z={ 255,B 25 }
+		color={					# LIFE RAINBOW (PRISM SWIRL)
+			x={ 240,life_rgb_r 25 }
+			y={ 240,life_rgb_g 25 }
+			z={ 240,life_rgb_b 25 }
 			alpha=255,swirl_fade2
 		}
 		position={
@@ -365,10 +365,10 @@ particle={
 			y=1
 			shader="ParticleAdditive"
 		}
-		color={				# ORIGNAL ELF			# ORIGNAL BLUE
-			x=122			# x=70					# x=70
-			y=69			# y=255					# y=150
-			z=255			# z=255					# z=255
+		color={				# SHIFTED SYSTEM CYCLE (CONTRASTING FLARE)
+			x=180,shift_rgb_r
+			y=180,shift_rgb_g
+			z=180,shift_rgb_b
 			alpha=30,alpha_fade
 		}
 		position={
@@ -389,7 +389,7 @@ particle={
 		rotation={ 5 0 }
 		rotation_speed={ 0 0 }
 	}
-	animation={
+		animation={
 		name="alpha_fade"
 		start=0
 		duration=1
@@ -455,43 +455,82 @@ particle={
 		time="life"
 	}
 	animation={
-		name="R"
+		name="life_rgb_r"
 		start=0
 		duration=1
 		repeat=no
 		minValue=0
 		maxValue=1
 		curve={
-			0 0.211 0.079 0.984 0.318 0.953 0.482 0.328 1 0.078 
+			0 1 0.1667 1 0.3333 0.55 0.6667 0.55 0.8333 1 1 1 
 		}
 		op="MUL"
 		time="life"
 	}
 	animation={
-		name="G"
+		name="life_rgb_g"
 		start=0
 		duration=1
 		repeat=no
 		minValue=0
 		maxValue=1
 		curve={
-			0 1 0.285 0.953 0.412 0.5 0.532 0.305 1 0.102 
+			0 0.55 0.1667 1 0.5 1 0.6667 0.55 1 0.55 
 		}
 		op="MUL"
 		time="life"
 	}
 	animation={
-		name="B"
+		name="life_rgb_b"
 		start=0
 		duration=1
 		repeat=no
 		minValue=0
 		maxValue=1
 		curve={
-			0 1 0.285 1 0.491 0.828 1 1 
+			0 0.55 0.3333 0.55 0.5 1 0.8333 1 1 0.55 
 		}
 		op="MUL"
 		time="life"
+	}
+	animation={
+		name="shift_rgb_r"
+		start=0
+		duration=5
+		repeat=yes
+		minValue=0
+		maxValue=1
+		curve={
+			0 0.55 0.1667 0.55 0.3333 1 0.6667 1 0.8333 0.55 1 0.55 
+		}
+		op="MUL"
+		time="system"
+	}
+	animation={
+		name="shift_rgb_g"
+		start=0
+		duration=5
+		repeat=yes
+		minValue=0
+		maxValue=1
+		curve={
+			0 1 0.1667 0.55 0.5 0.55 0.6667 1 1 1 
+		}
+		op="MUL"
+		time="system"
+	}
+	animation={
+		name="shift_rgb_b"
+		start=0
+		duration=5
+		repeat=yes
+		minValue=0
+		maxValue=1
+		curve={
+			0 1 0.3333 1 0.5 0.55 0.8333 0.55 1 1 
+		}
+		op="MUL"
+		time="system"
 	}
 	animation={
 		name="sparks_fade"
@@ -528,6 +567,45 @@ particle={
 		maxValue=1
 		curve={
 			0 0 0.12353 1 0.56176 0.49219 1 0 
+		}
+		op="MUL"
+		time="life"
+	}
+	animation={
+		name="glow_life_r"
+		start=0
+		duration=1
+		repeat=no
+		minValue=0
+		maxValue=1
+		curve={
+			0 0.55 0.1667 0.55 0.3333 1 0.6667 1 0.8333 0.55 1 0.55 
+		}
+		op="MUL"
+		time="life"
+	}
+	animation={
+		name="glow_life_g"
+		start=0
+		duration=1
+		repeat=no
+		minValue=0
+		maxValue=1
+		curve={
+			0 1 0.1667 0.55 0.5 0.55 0.6667 1 1 1 
+		}
+		op="MUL"
+		time="life"
+	}
+	animation={
+		name="glow_life_b"
+		start=0
+		duration=1
+		repeat=no
+		minValue=0
+		maxValue=1
+		curve={
+			0 1 0.3333 1 0.5 0.55 0.8333 0.55 1 1 
 		}
 		op="MUL"
 		time="life"

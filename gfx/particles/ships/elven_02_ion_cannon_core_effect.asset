@@ -1,0 +1,296 @@
+particle={
+	name="elven_02_ion_cannon_core_effect"
+	subsystem={
+		name="smoke"
+		max_amount=8
+		slave_particles=0
+		emitter_type="point"
+		invert=no
+		trail=no
+		local_space=yes
+		billboard=yes
+		hide=no
+		texture={
+			file="gfx/particles/cloud.dds"
+			x=1
+			y=1
+			shader="ParticleAdditive"
+		}
+		color={
+			x=210.000,rgb_phase1_r
+			y=210.000,rgb_phase1_g
+			z=210.000,rgb_phase1_b
+			alpha=100.000,alpha_fade
+		}
+		position={
+		}
+		duration=-1.000
+		velocity_pitch={ 0.000 180.000 }
+		velocity_yaw={ 0.000 180.000 }
+		velocity=2.000
+		life={ 1.000 0.300 }
+		emission=5.000
+		size={ 4.000 0.300 }
+		rotation={ 0.000 180.000 }
+	}
+	subsystem={
+		name="fire"
+		max_amount=10
+		slave_particles=0
+		emitter_type="point"
+		invert=no
+		trail=no
+		local_space=yes
+		billboard=yes
+		hide=no
+		texture={
+			file="gfx/particles/fire04.dds"
+			x=1
+			y=1
+			shader="ParticleAdditive"
+		}
+		color={
+			x=220.000,rgb_phase2_r
+			y=220.000,rgb_phase2_g
+			z=220.000,rgb_phase2_b
+			alpha=150.000,alpha_fade
+		}
+		position={
+		}
+		duration=-1.000
+		velocity_pitch={ 0.000 180.000 }
+		velocity_yaw={ 0.000 180.000 }
+		life={ 1.500 0.300 }
+		emission=5.000
+		size={ 7.000,grow_fire 0.300 }
+		rotation={ 0.000 180.000 }
+	}
+	subsystem={
+		name="halos"
+		max_amount=5
+		slave_particles=0
+		emitter_type="point"
+		invert=no
+		trail=no
+		local_space=yes
+		billboard=yes
+		hide=no
+		texture={
+			file="gfx/particles/bubble.dds"
+			x=1
+			y=1
+			shader="ParticleAdditive"
+		}
+		color={
+			x=240.000,rgb_phase3_r
+			y=240.000,rgb_phase3_g
+			z=240.000,rgb_phase3_b
+			alpha=50.000,alpha_fade
+		}
+		position={
+		}
+		duration=-1.000
+		velocity_pitch={ 0.000 180.000 }
+		velocity_yaw={ 0.000 180.000 }
+		life=1.500
+		emission=1.000
+		size=8.000,grow_fire
+		rotation={ 0.000 180.000 }
+	}
+	animation={
+		name="alpha_fade"
+		start=0.000
+		duration=1.000
+		repeat=no
+		minValue=0.000
+		maxValue=1.000
+		curve={
+			0.000 0.000 0.238 0.844 0.709 0.820 1.000 0.000 
+		}
+		op="MUL"
+		time="life"
+	}
+	animation={
+		name="grow_fire"
+		start=0.000
+		duration=1.000
+		repeat=no
+		minValue=0.000
+		maxValue=1.000
+		curve={
+			0.000 0.211 1.000 1.000 
+		}
+		op="MUL"
+		time="life"
+	}
+	animation={
+		name="rgb_phase1_r"
+		start=0.000
+		duration=1.000
+		repeat=no
+		minValue=0.000
+		maxValue=1.000
+		curve={
+			0.000 1.000
+			0.166 1.000
+			0.333 0.000
+			0.666 0.000
+			0.833 1.000
+			1.000 1.000
+		}
+		op="MUL"
+		time="life"
+	}
+	animation={
+		name="rgb_phase1_g"
+		start=0.000
+		duration=1.000
+		repeat=no
+		minValue=0.000
+		maxValue=1.000
+		curve={
+			0.000 0.000
+			0.166 1.000
+			0.500 1.000
+			0.666 0.000
+			1.000 0.000
+		}
+		op="MUL"
+		time="life"
+	}
+	animation={
+		name="rgb_phase1_b"
+		start=0.000
+		duration=1.000
+		repeat=no
+		minValue=0.000
+		maxValue=1.000
+		curve={
+			0.000 0.000
+			0.333 0.000
+			0.500 1.000
+			0.833 1.000
+			1.000 0.000
+		}
+		op="MUL"
+		time="life"
+	}
+	animation={
+		name="rgb_phase2_r"
+		start=0.000
+		duration=1.000
+		repeat=no
+		minValue=0.000
+		maxValue=1.000
+		curve={
+			0.000 0.000
+			0.333 0.000
+			0.500 1.000
+			0.833 1.000
+			1.000 0.000
+		}
+		op="MUL"
+		time="life"
+	}
+	animation={
+		name="rgb_phase2_g"
+		start=0.000
+		duration=1.000
+		repeat=no
+		minValue=0.000
+		maxValue=1.000
+		curve={
+			0.000 1.000
+			0.166 1.000
+			0.333 0.000
+			0.666 0.000
+			0.833 1.000
+			1.000 1.000
+		}
+		op="MUL"
+		time="life"
+	}
+	animation={
+		name="rgb_phase2_b"
+		start=0.000
+		duration=1.000
+		repeat=no
+		minValue=0.000
+		maxValue=1.000
+		curve={
+			0.000 0.000
+			0.166 1.000
+			0.500 1.000
+			0.666 0.000
+			1.000 0.000
+		}
+		op="MUL"
+		time="life"
+	}
+	animation={
+		name="rgb_phase3_r"
+		start=0.000
+		duration=1.000
+		repeat=no
+		minValue=0.000
+		maxValue=1.000
+		curve={
+			0.000 0.000
+			0.166 1.000
+			0.500 1.000
+			0.666 0.000
+			1.000 0.000
+		}
+		op="MUL"
+		time="life"
+	}
+	animation={
+		name="rgb_phase3_g"
+		start=0.000
+		duration=1.000
+		repeat=no
+		minValue=0.000
+		maxValue=1.000
+		curve={
+			0.000 0.000
+			0.333 0.000
+			0.500 1.000
+			0.833 1.000
+			1.000 0.000
+		}
+		op="MUL"
+		time="life"
+	}
+	animation={
+		name="rgb_phase3_b"
+		start=0.000
+		duration=1.000
+		repeat=no
+		minValue=0.000
+		maxValue=1.000
+		curve={
+			0.000 1.000
+			0.166 1.000
+			0.333 0.000
+			0.666 0.000
+			0.833 1.000
+			1.000 1.000
+		}
+		op="MUL"
+		time="life"
+	}
+	force={
+		type="planar"
+		name="force0"
+		position={
+			0.000 0.000 0.000 
+		}
+		direction={
+			0.000 1.000 0.000 
+		}
+		local_force=yes
+		yaw=0.000
+		division=16
+		amount=5.000
+	}
+}

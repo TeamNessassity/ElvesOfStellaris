@@ -17,7 +17,7 @@ entity = {
 	
 	default_state = "idle"
 	state = { name = "idle" state_time = 5 
-		start_event = { node = "xl_gun_01" particle = "elven_01_ion_cannon_core_effect" keep_particle = yes trigger_once = yes }
+		start_event = { node = "xl_gun_01" particle = "elven_02_ion_cannon_core_effect" keep_particle = yes trigger_once = yes }
 	}
 
 	game_data = {

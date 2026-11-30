@@ -233,7 +233,7 @@ entity = {
 	name = "elven_02_mining_station_section_entity"
 	pdxmesh = "elven_01_mining_station_mesh"
 	
-	attach = { "beamnode" = "elven_01_mining_beam_main_entity" }
+	attach = { "beamnode" = "elven_02_mining_beam_main_entity" }
 	
 	default_state = "idle"
 	
@@ -296,7 +296,7 @@ entity = {
 	default_state = "idle"
 	state = { 
 				name = "idle" state_time = 5
-				event = { time = 0.0 node = "center" particle = "elven_01_new_mining_beam_effect" keep_particle = yes trigger_once = yes }
+				event = { time = 0.0 node = "center" particle = "elven_02_new_mining_beam_effect" keep_particle = yes trigger_once = yes }
 	}
 	
 	scale = 1.0

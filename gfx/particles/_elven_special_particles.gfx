@@ -15,11 +15,31 @@ objectTypes = {
 	}
 
 	####################
+	## RGB ION CANNON ##
+	####################
+	pdxparticle = {
+		name = "elven_02_ion_cannon_core_effect"
+		type = "elven_02_ion_cannon_core_effect"
+		
+		scale = 1.0
+	}
+
+	####################
 	## MINING STATION ##
 	####################
 	pdxparticle = {
 		name = "elven_01_new_mining_beam_effect"
 		type = "elven_01_new_mining_beam_effect"
+		
+		scale = 1.0
+	}
+
+	########################
+	## RGB MINING STATION ##
+	########################
+	pdxparticle = {
+		name = "elven_02_new_mining_beam_effect"
+		type = "elven_02_new_mining_beam_effect"
 		
 		scale = 1.0
 	}
@@ -30,6 +50,13 @@ objectTypes = {
 	pdxparticle = {
 		name = "elven_01_hyper_relay_portal_effect"
 		type = "elven_01_hyper_relay_portal_file"
+		
+		scale = 1.0
+	}
+
+	pdxparticle = {
+		name = "elven_02_hyper_relay_portal_effect"
+		type = "elven_02_hyper_relay_portal_file"
 		
 		scale = 1.0
 	}
@@ -54,10 +81,11 @@ objectTypes = {
 		
 		scale = 2.5
 	}
-	
 
-
-
-
-
+	pdxparticle = {
+		name = "elven_02_gateway_portal_effect"
+		type = "elven_02_gateway_portal_file"
+		
+		scale = 2.5
+	}
 }
